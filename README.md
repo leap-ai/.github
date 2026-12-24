@@ -18,22 +18,22 @@ Start new projects with the links in the second column. Treat the old setup guid
 
 | Older repository | Current path |
 | --- | --- |
-| remix-my-face | [Avatars](https://github.com/leap-ai/leap-ai-avatars) shows how to use a reference photo. |
+| remix-my-face (archived) | [Avatars](https://github.com/leap-ai/leap-ai-avatars) shows how to use a reference photo. |
 | ambience, wallpapers-ai, wallpapers.py | Use [Image Studio](https://github.com/leap-ai/flux-image-studio) for images with a seed and aspect ratio. |
-| leap-generate-mario, cog-realistic-vision-v4 | [Image Studio](https://github.com/leap-ai/flux-image-studio) runs a hosted image model. For available models, see the [catalog](https://www.tryleap.ai/models). |
-| leap-sdk-demo | Follow the [API quickstart](https://www.tryleap.ai/docs/quickstart) or try [a JavaScript client](https://github.com/leap-ai/flux-image-studio). |
-| toonify-ios, toonify-backend | See [photo uploads](https://www.tryleap.ai/docs/files) and the [photo-to-cartoon schema](https://api.tryleap.ai/v1/public/models/leap/photo-to-cartoon@2). Keep the key out of mobile apps. |
+| leap-generate-mario, cog-realistic-vision-v4 | [Image Studio](https://github.com/leap-ai/flux-image-studio) runs a hosted image model. For available models, see the [catalog](https://www.tryleap.ai/models?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs). |
+| leap-sdk-demo | Follow the [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) or try [a JavaScript client](https://github.com/leap-ai/flux-image-studio). |
+| toonify-ios, toonify-backend | See [photo uploads](https://www.tryleap.ai/docs/files?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and the [photo-to-cartoon schema](https://api.tryleap.ai/v1/public/models/leap/photo-to-cartoon@2). Keep the key out of mobile apps. |
 
 ## Previous SDKs and documentation
 
-Existing integrations can depend on earlier releases. Check the input and response formats before you migrate. Current REST calls use the [generation endpoint](https://www.tryleap.ai/docs/generations).
+Existing integrations can depend on earlier releases. Check the input and response formats before you migrate. Current REST calls use the [generation endpoint](https://www.tryleap.ai/docs/generations?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs).
 
 | Older repository | Current path |
 | --- | --- |
-| leap-sdk-deprecated, leap-sdks | [API quickstart](https://www.tryleap.ai/docs/quickstart) and [authentication](https://www.tryleap.ai/docs/authentication) |
-| workflows-sdks, leap-workflows-swift-sdk | [Track a video job](https://github.com/leap-ai/veo-image-to-video) or read about [generations](https://www.tryleap.ai/docs/generations). The old workflow IDs do not apply. |
-| api-schemas, docs-v2 | [OpenAPI document](https://www.tryleap.ai/docs/openapi.json) and [API reference](https://www.tryleap.ai/docs/api-reference/introduction) |
+| leap-sdk-deprecated, leap-sdks | [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and [authentication](https://www.tryleap.ai/docs/authentication?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) |
+| workflows-sdks, leap-workflows-swift-sdk | [Track a video job](https://github.com/leap-ai/veo-image-to-video) or read about [generations](https://www.tryleap.ai/docs/generations?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs). The old workflow IDs do not apply. |
+| api-schemas, docs-v2 | [OpenAPI document](https://www.tryleap.ai/docs/openapi.json?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and [API reference](https://www.tryleap.ai/docs/api-reference/introduction?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) |
 
-For AI assistants, [connect Leap Media MCP](https://www.tryleap.ai/docs/mcp/connect) or [build a read-only MCP client](https://github.com/leap-ai/leap-mcp-quote-lab).
+For AI assistants, [connect Leap Media MCP](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) or [build a read-only MCP client](https://github.com/leap-ai/leap-mcp-quote-lab).
 
-For help with a run, contact [Leap support](https://www.tryleap.ai/docs/support). Keep private data out of public issues.
+For help with a run, contact [Leap support](https://www.tryleap.ai/docs/support?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs). Keep private data out of public issues.
