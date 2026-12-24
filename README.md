@@ -1,6 +1,6 @@
 # Which Leap example should I use?
 
-Start with one of the [seven current templates](https://github.com/leap-ai#start-with-a-working-app). Try six local JavaScript apps or [price a voice-over in Python or TypeScript](https://github.com/leap-ai/leap-voice-over) without an API key. For live requests, keep your key on a server.
+Start with one of the [eight current templates](https://github.com/leap-ai#start-with-a-working-app). Try six local JavaScript apps, [open a 3D sample in Blender](https://github.com/leap-ai/text-to-3d) or [price a voice-over in Python or TypeScript](https://github.com/leap-ai/leap-voice-over) without an API key. For live requests, keep your key on a server.
 
 ## Rebuilt projects
 
