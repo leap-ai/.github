@@ -1,51 +1,49 @@
-<a href="https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_logo"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/leap.png" width="56" alt="Leap"></a>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/mobile-dark.webp">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/desktop-dark.webp">
+  <img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/desktop.webp" width="100%" alt="What will you build? A travel poster, a film frame, a record and a mint green radio from Leap.">
+</picture>
 
 # Leap API and MCP examples
 
-Build an image generator, animate a photo or compare prices before you spend credit. The Leap API also supports audio and 3D models. Connect an AI assistant to [Leap Media MCP](https://www.tryleap.ai/docs/mcp/overview?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) to use the same models.
-
-[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile) · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Model catalog](https://www.tryleap.ai/models?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs)
-
-## Start with a working app
-
-With Node.js 22.13 or newer, run these commands in a terminal. Open [127.0.0.1:4311](http://127.0.0.1:4311), choose **Check price**, then **Run demo**.
+Build an image generator with [FLUX.2 Pro](https://github.com/leap-ai/flux-image-studio). Start the local demo with Node.js 22.13 or newer. No key or package install needed.
 
 ```sh
 git clone https://github.com/leap-ai/flux-image-studio.git
-cd flux-image-studio
-npm start
+cd flux-image-studio && npm start
 ```
 
-All six demos run locally without an API key. Open a repository and select **Use this template** to make your own copy.
+Open [127.0.0.1:4311](http://127.0.0.1:4311) and select **Check price**, then **Run demo**. The demo uses a fixed illustration. [Connect to Leap](https://github.com/leap-ai/flux-image-studio#connect-to-leap) to make your own image with paid credit.
 
-| [Text to image](https://github.com/leap-ai/flux-image-studio) | [Image to video](https://github.com/leap-ai/veo-image-to-video) | [MCP price comparison](https://github.com/leap-ai/leap-mcp-quote-lab) |
-| --- | --- | --- |
-| [![A red cable car in the Alps](https://raw.githubusercontent.com/leap-ai/.github/main/profile/flux-image-studio.png)](https://github.com/leap-ai/flux-image-studio) | [![A sailboat at sunset](https://raw.githubusercontent.com/leap-ai/.github/main/profile/veo-image-to-video.png)](https://github.com/leap-ai/veo-image-to-video) | [![Sample prices for two images on Pro and Max](https://raw.githubusercontent.com/leap-ai/.github/main/profile/leap-mcp-quote-lab.png)](https://github.com/leap-ai/leap-mcp-quote-lab) |
-| Set a seed and aspect ratio. Check the price before you run FLUX.2 Pro. | Send a first frame to Veo 3.1 Lite. Resume a video job after a reload. | Compare two FLUX quotes with a read-only Node.js client. Inspect both tool calls. |
+**[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
 
-| [AI avatars and headshots](https://github.com/leap-ai/leap-ai-avatars) | [Profile banners](https://github.com/leap-ai/leap-ai-cover-images) | [Sketch to image](https://github.com/leap-ai/draw-it) |
-| --- | --- | --- |
-| [![Illustrated portrait with round glasses](https://raw.githubusercontent.com/leap-ai/.github/main/profile/leap-ai-avatars.png)](https://github.com/leap-ai/leap-ai-avatars) | [![A coastal villa above a bay](https://raw.githubusercontent.com/leap-ai/.github/main/profile/leap-ai-cover-images.png)](https://github.com/leap-ai/leap-ai-cover-images) | [![Lighthouse at dusk](https://raw.githubusercontent.com/leap-ai/.github/main/profile/draw-it.png)](https://github.com/leap-ai/draw-it) |
-| Use one selfie for an avatar or headshot. Ask for consent before upload. | Preview your text and crop for LinkedIn, YouTube, Facebook, X or Twitch. | Sketch on a canvas. Turn the lines into a photo, illustration, watercolor or 3D render. |
+## Start with a working app
 
-The previews show local samples. Live image and video runs use [paid credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs). Quotes are free. Keep your API key on the server.
+<p><a href="https://github.com/leap-ai/flux-image-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/flux-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/flux.webp" width="49%" alt="Text to image with FLUX.2 Pro"></picture></a> <a href="https://github.com/leap-ai/veo-image-to-video"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/veo-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/veo.webp" width="49%" alt="Image to video with Veo 3.1 Lite"></picture></a></p>
+<p><a href="https://github.com/leap-ai/leap-voice-over"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/voice-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/voice.webp" width="49%" alt="Text to speech with Python"></picture></a> <a href="https://github.com/leap-ai/leap-mcp-quote-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/mcp-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/mcp.webp" width="49%" alt="Compare FLUX prices with MCP"></picture></a></p>
+<p><a href="https://github.com/leap-ai/leap-ai-avatars"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/avatars-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/avatars.webp" width="49%" alt="Avatars and headshots from one photo"></picture></a> <a href="https://github.com/leap-ai/leap-ai-cover-images"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/banners-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/banners.webp" width="49%" alt="Profile banners for five platforms"></picture></a></p>
+<p><a href="https://github.com/leap-ai/draw-it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/sketch-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/sketch.webp" width="49%" alt="Sketch to image with a canvas"></picture></a> <a href="https://www.tryleap.ai/docs/quickstart?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=leap_examples&amp;utm_content=profile_docs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/docs-dark.webp"><img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/docs.webp" width="49%" alt="Leap API quickstart"></picture></a></p>
 
-## Check a model from Python
+## Choose your example
 
-This public lookup lists the video lengths Veo accepts. It uses Python 3 and needs no key.
+- **[Text to image](https://github.com/leap-ai/flux-image-studio)** — Control a seed and aspect ratio with FLUX.2 Pro.
+- **[Image to video](https://github.com/leap-ai/veo-image-to-video)** — Give Veo a first frame and resume a job after a reload.
+- **[Text to speech](https://github.com/leap-ai/leap-voice-over)** — Price a script with Python or TypeScript. Record a voice-over with Python.
+- **[MCP client](https://github.com/leap-ai/leap-mcp-quote-lab)** — Compare two FLUX quotes in Node.js. Inspect both tool calls.
+- **[Avatars and headshots](https://github.com/leap-ai/leap-ai-avatars)** — Get permission and upload one reference photo.
+- **[Profile banners](https://github.com/leap-ai/leap-ai-cover-images)** — Preview a crop for LinkedIn, YouTube, Facebook, X or Twitch.
+- **[Sketch to image](https://github.com/leap-ai/draw-it)** — Draw on a canvas. Try a watercolor, photo, illustration or 3D render.
 
-```python
-import json
-from urllib.request import urlopen
+The six JavaScript apps run offline after cloning. The [Python and TypeScript estimators](https://github.com/leap-ai/leap-voice-over) read a public price without uploading your script. Keep API keys on the server. Quotes are free and [successful runs use credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs).
 
-url = "https://api.tryleap.ai/v1/public/models/google/veo-3.1-lite"
-with urlopen(url, timeout=15) as response:
-    model = json.load(response)
-print(model["input_schema"]["properties"]["duration"]["enum"])
+## Check a model without a key
+
+Use curl and jq to list the clip lengths Veo accepts.
+
+```sh
+curl -fsS https://api.tryleap.ai/v1/public/models/google/veo-3.1-lite \
+  | jq '.input_schema.properties.duration.enum'
 ```
 
-## Moving from an older Leap project?
-
-Avatars, Cover Images and Draw It now use the current API. The old SDKs and Workflows examples use earlier interfaces. Start new code with [the current REST API](https://www.tryleap.ai/docs/api-reference/introduction?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) or [MCP tools](https://www.tryleap.ai/docs/mcp/tools?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs). See [which example to use](https://github.com/leap-ai/.github/blob/main/README.md).
-
-[Developer guide](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Support](https://www.tryleap.ai/docs/support?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs)
+For earlier SDKs, training jobs and Workflows projects, see the [migration guide](https://github.com/leap-ai/.github). [Developer guide](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_developers) · [Support](https://www.tryleap.ai/docs/support?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs)

@@ -1,6 +1,6 @@
 # Which Leap example should I use?
 
-Start with one of the [six current templates](https://github.com/leap-ai#start-with-a-working-app). Each demo runs locally without a key. For live requests, keep your key on a server.
+Start with one of the [seven current templates](https://github.com/leap-ai#start-with-a-working-app). Try six local JavaScript apps or [price a voice-over in Python or TypeScript](https://github.com/leap-ai/leap-voice-over) without an API key. For live requests, keep your key on a server.
 
 ## Rebuilt projects
 
@@ -30,9 +30,11 @@ Existing integrations can depend on earlier releases. Check the input and respon
 
 | Older repository | Current path |
 | --- | --- |
-| leap-sdk-deprecated, leap-sdks | [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and [authentication](https://www.tryleap.ai/docs/authentication?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) |
+| [leap-sdk-deprecated (archived)](https://github.com/leap-ai/leap-sdk-deprecated), leap-sdks | [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and [authentication](https://www.tryleap.ai/docs/authentication?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) |
 | workflows-sdks, leap-workflows-swift-sdk | [Track a video job](https://github.com/leap-ai/veo-image-to-video) or read about [generations](https://www.tryleap.ai/docs/generations?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs). The old workflow IDs do not apply. |
 | api-schemas, docs-v2 | [OpenAPI document](https://www.tryleap.ai/docs/openapi.json?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) and [API reference](https://www.tryleap.ai/docs/api-reference/introduction?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) |
+
+For Swift clients that receive HTTP 413, check the [file upload limits](https://www.tryleap.ai/docs/files). Send supported images up to 4 MB as bytes. Use direct uploads for video and sound. Pass the returned file ID into your generation request.
 
 For AI assistants, [connect Leap Media MCP](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=migration_docs) or [build a read-only MCP client](https://github.com/leap-ai/leap-mcp-quote-lab).
 
