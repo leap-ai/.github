@@ -23,11 +23,11 @@ Or build with the OpenAPI-generated TypeScript and JavaScript SDK ([`leap-ai/lea
 import { Leap } from "@leap-ai/sdk";
 
 const leap = new Leap({ apiKey: null });
-const model = await leap.publicModels.retrieve("black-forest-labs/flux-2-pro");
+const model = await leap.publicModels.retrieve("google/nano-banana-3");
 console.log(model.pricing, model.input_schema);
 ```
 
-**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
+**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Wallpapers AI (Next.js)](https://github.com/leap-ai/wallpapers-ai)** · **[Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
 
 [Setup guides for all eight templates](https://www.tryleap.ai/docs/examples/github) · [Make and edit media in Leap chat](https://www.tryleap.ai/chat)
 
@@ -40,23 +40,25 @@ console.log(model.pricing, model.input_schema);
 
 ## Choose your example
 
-- **[Text to image](https://github.com/leap-ai/flux-image-studio)** — Control a seed and aspect ratio with FLUX.2 Pro.
+- **[Wallpapers AI](https://github.com/leap-ai/wallpapers-ai)** — Next.js 15 + `@leap-ai/sdk` wallpaper studio with Nano Banana 3 and FLUX 3.1 Image, server-side key, spend caps, and one-click Vercel deploy.
+- **[Ambience](https://github.com/leap-ai/ambience)** — Zero-build Manifest V3 Chrome new-tab extension with offline Leap wallpapers, quotes, and optional BYOK generation.
+- **[Text to image](https://github.com/leap-ai/flux-image-studio)** — Control a seed and aspect ratio with FLUX.
 - **[Image to video](https://github.com/leap-ai/veo-image-to-video)** — Give Veo a first frame and resume a job after a reload.
 - **[Text to speech](https://github.com/leap-ai/leap-voice-over)** — Price a script with Python or TypeScript. Record a voice-over with Python.
-- **[Text to 3D](https://github.com/leap-ai/text-to-3d)** — Try a local crystal in Blender. Save a Meshy 6 GLB with TypeScript.
-- **[MCP client](https://github.com/leap-ai/leap-mcp-quote-lab)** — Compare two FLUX quotes in Node.js. Inspect both tool calls.
+- **[Text to 3D](https://github.com/leap-ai/text-to-3d)** — Try a local crystal in Blender. Save a 3D GLB with TypeScript.
+- **[MCP client](https://github.com/leap-ai/leap-mcp-quote-lab)** — Compare quotes in Node.js and inspect both MCP tool calls.
 - **[Avatars and headshots](https://github.com/leap-ai/leap-ai-avatars)** — Get permission and upload one reference photo.
 - **[Profile banners](https://github.com/leap-ai/leap-ai-cover-images)** — Preview a crop for LinkedIn, YouTube, Facebook, X or Twitch.
 - **[Sketch to image](https://github.com/leap-ai/draw-it)** — Draw on a canvas. Try a watercolor, photo, illustration or 3D render.
 
-The six browser demos use saved results. You can also open a sample 3D mesh offline. The [Python and TypeScript estimators](https://github.com/leap-ai/leap-voice-over) read a public price without uploading your script. Keep API keys on the server. Quotes are free and [successful runs use credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs).
+The gallery and browser demos use saved Leap results so you can explore without a key. Keep API keys on the server. Quotes are free and [successful runs use credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs).
 
-## Check a model without a key
+## Check a flagship model without a key
 
-Use curl and jq to list the clip lengths Veo accepts.
+Use curl and jq to list the clip lengths Kling 4.0 accepts.
 
 ```sh
-curl -fsS https://api.tryleap.ai/v1/public/models/google/veo-3.1-lite \
+curl -fsS https://api.tryleap.ai/v1/public/models/kling/kling-4.0 \
   | jq '.input_schema.properties.duration.enum'
 ```
 
