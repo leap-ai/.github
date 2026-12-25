@@ -4,7 +4,7 @@
 
 Do not open a public GitHub issue for a security vulnerability.
 
-Send a report to `security@tryleap.ai` (or `support@mail.tryleap.ai` for general support) with:
+Use [GitHub private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability) on the affected repository, or contact `support@mail.tryleap.ai` with:
 
 - The affected repository, endpoint, or package
 - Steps to reproduce the issue
