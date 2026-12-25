@@ -7,16 +7,18 @@
 
 # Leap API and MCP examples
 
-Build an image generator with [FLUX.2 Pro](https://github.com/leap-ai/flux-image-studio). Start the local demo with Node.js 22.13 or newer. No key or package install needed.
+Build an image generator with [FLUX.2 Pro](https://github.com/leap-ai/flux-image-studio). Try the saved illustration with Node.js 22.13 or later. The demo uses no API key and makes no requests to Leap.
 
 ```sh
 git clone https://github.com/leap-ai/flux-image-studio.git
 cd flux-image-studio && npm start
 ```
 
-Open [127.0.0.1:4311](http://127.0.0.1:4311) and select **Check price**, then **Run demo**. The demo uses a fixed illustration. [Connect to Leap](https://github.com/leap-ai/flux-image-studio#connect-to-leap) to make your own image with paid credit.
+Open [127.0.0.1:4311](http://127.0.0.1:4311) and select **Check price**, then **Run demo**. [Connect to Leap](https://github.com/leap-ai/flux-image-studio#connect-to-leap) to make your own image with paid credit.
 
 **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
+
+[Setup guides for all eight templates](https://www.tryleap.ai/docs/examples/github) · [Make and edit media in Leap chat](https://www.tryleap.ai/chat)
 
 ## Start with a working app
 
@@ -36,7 +38,7 @@ Open [127.0.0.1:4311](http://127.0.0.1:4311) and select **Check price**, then **
 - **[Profile banners](https://github.com/leap-ai/leap-ai-cover-images)** — Preview a crop for LinkedIn, YouTube, Facebook, X or Twitch.
 - **[Sketch to image](https://github.com/leap-ai/draw-it)** — Draw on a canvas. Try a watercolor, photo, illustration or 3D render.
 
-The six JavaScript apps run offline after cloning. The [Python and TypeScript estimators](https://github.com/leap-ai/leap-voice-over) read a public price without uploading your script. Keep API keys on the server. Quotes are free and [successful runs use credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs).
+The six browser demos use saved results. You can also open a sample 3D mesh offline. The [Python and TypeScript estimators](https://github.com/leap-ai/leap-voice-over) read a public price without uploading your script. Keep API keys on the server. Quotes are free and [successful runs use credit](https://www.tryleap.ai/docs/pricing?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs).
 
 ## Check a model without a key
 
