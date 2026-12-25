@@ -10,11 +10,14 @@
 Install [Leap Agent Skills](https://github.com/leap-ai/skills) in one command for **Claude Code**, **Codex**, or **Cursor** to make images, product photos, video ads, voice-overs, music, and 3D models from one Leap balance.
 
 ```sh
-# Cross-agent (Claude Code, Codex, Cursor)
+# Cross-agent skills (Claude Code, Codex, Cursor)
 npx --yes skills add leap-ai/skills -y --agent claude-code
 
 # Claude Code plugin (skills + MCP server)
 claude plugin marketplace add leap-ai/skills && claude plugin install leap@leap
+
+# Leap CLI via Homebrew (quote-first with --max-usd spend limits)
+brew install leap-ai/tap/leap
 ```
 
 Or build with the OpenAPI-generated TypeScript and JavaScript SDK ([`leap-ai/leap-js`](https://github.com/leap-ai/leap-js), `@leap-ai/sdk`):
@@ -27,7 +30,7 @@ const model = await leap.publicModels.retrieve("google/nano-banana-3");
 console.log(model.pricing, model.input_schema);
 ```
 
-**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Wallpapers AI (Next.js)](https://github.com/leap-ai/wallpapers-ai)** · **[Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
+**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Leap CLI](https://github.com/leap-ai/cli)** · **[Homebrew Tap](https://github.com/leap-ai/homebrew-tap)** · **[Wallpapers AI (Next.js)](https://github.com/leap-ai/wallpapers-ai)** · **[Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
 
 [Setup guides for all eight templates](https://www.tryleap.ai/docs/examples/github) · [Make and edit media in Leap chat](https://www.tryleap.ai/chat)
 
@@ -40,6 +43,7 @@ console.log(model.pricing, model.input_schema);
 
 ## Choose your example
 
+- **[Leap CLI](https://github.com/leap-ai/cli)** — Official terminal CLI (`@leap-ai/cli`, `brew install leap-ai/tap/leap`) with upfront quotes, interactive approval, and `--max-usd` caps for scripts.
 - **[Wallpapers AI](https://github.com/leap-ai/wallpapers-ai)** — Next.js 15 + `@leap-ai/sdk` wallpaper studio with Nano Banana 3 and FLUX 3.1 Image, server-side key, spend caps, and one-click Vercel deploy.
 - **[Ambience](https://github.com/leap-ai/ambience)** — Zero-build Manifest V3 Chrome new-tab extension with offline Leap wallpapers, quotes, and optional BYOK generation.
 - **[Text to image](https://github.com/leap-ai/flux-image-studio)** — Control a seed and aspect ratio with FLUX.
