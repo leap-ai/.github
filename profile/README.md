@@ -30,7 +30,7 @@ const model = await leap.publicModels.retrieve("google/nano-banana-3");
 console.log(model.pricing, model.input_schema);
 ```
 
-**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Leap CLI](https://github.com/leap-ai/cli)** · **[Homebrew Tap](https://github.com/leap-ai/homebrew-tap)** · **[Wallpapers AI (Next.js)](https://github.com/leap-ai/wallpapers-ai)** · **[Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [SDK docs](https://www.tryleap.ai/docs/sdks?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [CLI docs](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
+**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[TypeScript SDK](https://github.com/leap-ai/leap-js)** · **[Leap CLI](https://github.com/leap-ai/cli)** · **[Homebrew Tap](https://github.com/leap-ai/homebrew-tap)** · **[App Templates (Next.js Studio)](https://github.com/leap-ai/app-templates)** · **[Wallpapers AI](https://github.com/leap-ai/wallpapers-ai)** · **[Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [SDK docs](https://www.tryleap.ai/docs/sdks?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [CLI docs](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
 
 [Setup guides for all eight templates](https://www.tryleap.ai/docs/examples/github) · [Make and edit media in Leap chat](https://www.tryleap.ai/chat)
 
@@ -43,6 +43,7 @@ console.log(model.pricing, model.input_schema);
 
 ## Choose your example
 
+- **[App Templates (Multi-Modal AI Studio)](https://github.com/leap-ai/app-templates)** — Next.js 15 + `@leap-ai/sdk` studio for Nano Banana 3, FLUX 3.1 Image, Kling 4.0, Veo 3.1 Fast, and Eleven v4 with Upstash Redis spend caps and one-click Vercel deploy.
 - **[Leap CLI](https://github.com/leap-ai/cli)** — Official terminal CLI (`@leap-ai/cli`, `brew install leap-ai/tap/leap`) with upfront quotes, interactive approval, and `--max-usd` caps for scripts.
 - **[Wallpapers AI](https://github.com/leap-ai/wallpapers-ai)** — Next.js 15 + `@leap-ai/sdk` wallpaper studio with Nano Banana 3 and FLUX 3.1 Image, server-side key, spend caps, and one-click Vercel deploy.
 - **[Ambience](https://github.com/leap-ai/ambience)** — Zero-build Manifest V3 Chrome new-tab extension with offline Leap wallpapers, quotes, and optional BYOK generation.
