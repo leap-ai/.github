@@ -1,6 +1,8 @@
 # Which Leap example should I use?
 
-Start with one of the [eight current templates](https://github.com/leap-ai#start-with-a-working-app). Try six local JavaScript apps, [open a 3D sample in Blender](https://github.com/leap-ai/text-to-3d) or [price a voice-over in Python or TypeScript](https://github.com/leap-ai/leap-voice-over) without an API key. For live requests, keep your key on a server.
+Start with one of the [eight current templates](https://github.com/leap-ai#start-with-a-working-app). The six browser demos show saved results. You can also [open a sample mesh in Blender](https://github.com/leap-ai/text-to-3d) or [estimate the cost of a voice-over](https://github.com/leap-ai/leap-voice-over) with public prices. None of these steps requires a key.
+
+To make new media, [connect a workspace key](https://www.tryleap.ai/docs/examples/github#connect-to-leap) on the server. Check the price for free. A successful generation uses paid credit.
 
 ## Rebuilt projects
 
