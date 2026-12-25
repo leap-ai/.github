@@ -5,18 +5,26 @@
   <img src="https://raw.githubusercontent.com/leap-ai/.github/main/profile/build/desktop.webp" width="100%" alt="What will you build? A travel poster, a film frame, a record and a mint green radio from Leap.">
 </picture>
 
-# Leap API and MCP examples
+# Leap Agent Skills, API and MCP examples
 
-Build an image generator with [FLUX.2 Pro](https://github.com/leap-ai/flux-image-studio). Try the saved illustration with Node.js 22.13 or later. The demo uses no API key and makes no requests to Leap.
+Install [Leap Agent Skills](https://github.com/leap-ai/skills) in one command for **Claude Code**, **Codex**, or **Cursor** to make images, product photos, video ads, voice-overs, music, and 3D models from one Leap balance.
+
+```sh
+# Cross-agent (Claude Code, Codex, Cursor)
+npx --yes skills add leap-ai/skills -y --agent claude-code
+
+# Claude Code plugin (skills + MCP server)
+claude plugin marketplace add leap-ai/skills && claude plugin install leap@leap
+```
+
+Or run the [FLUX.2 Pro image demo](https://github.com/leap-ai/flux-image-studio) locally with Node.js 22.13 or later (no API key required for the saved sample):
 
 ```sh
 git clone https://github.com/leap-ai/flux-image-studio.git
 cd flux-image-studio && npm start
 ```
 
-Open [127.0.0.1:4311](http://127.0.0.1:4311) and select **Check price**, then **Run demo**. [Connect to Leap](https://github.com/leap-ai/flux-image-studio#connect-to-leap) to make your own image with paid credit.
-
-**[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
+**[Install Agent Skills](https://github.com/leap-ai/skills)** · **[Get an API key](https://app.tryleap.ai/go/api?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile)** · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [Connect an MCP client](https://www.tryleap.ai/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=leap_examples&utm_content=profile_docs) · [OpenAPI](https://www.tryleap.ai/docs/openapi.json)
 
 [Setup guides for all eight templates](https://www.tryleap.ai/docs/examples/github) · [Make and edit media in Leap chat](https://www.tryleap.ai/chat)
 
